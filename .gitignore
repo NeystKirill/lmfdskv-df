@@ -1,0 +1,60 @@
+# Локальные корпусы / данные (не для git)
+AP_anal/
+reports/_workdir/
+reports/examples/
+
+# Build artefacts (CMake / C++)
+build/
+build-*/
+cmake-build-*/
+out/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.exp
+*.pdb
+*.ilk
+*.idb
+*.gch
+*.pch
+*.d
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+Testing/
+compile_commands.json
+.cmake/
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Python (на случай вспомогательных скриптов)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Tooling / scratch
+.claude/
+*.log
+*.tmp
+*.bak

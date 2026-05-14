@@ -1,0 +1,24 @@
+{
+  "page": 7,
+  "sheet_codes": "AP-4",
+  "found_objects" : [
+    {
+      "id": "tab_01",
+      "type": "table",
+	  "row_columns": [9, 3],
+	  "contains_img": "False",
+      "img_path": "table_01.png",
+      "img_cordinates": [1500, 200, 2100, 800], // координаты на листе
+      "bind": ["blueprint_01"],           // Прямая связь: таблица относится к этому чертежу
+      "title": "Specification of lintels",
+	  "mark": "PR-1"
+    },
+    {
+      "id": "blprt_01",
+      "type": "blueprint",
+      "img_path": "blueprint_01.png",
+      "img_cordinates": [100, 100, 1400, 1800],
+      "bind": ["tab_01", "note_01"]
+    }
+  ]
+}
